@@ -68,7 +68,7 @@ It replaces the EMO's hand-typed schedule spreadsheet and its scattered way of t
 - **Stage:**
   - **Capstone 1 (2026):** built the first version, with four core features.
   - **Capstone 2:** reworked the system around the EMO's real schedule and client feedback. It added several features, 113 automated tests and a pre-defense audit.
-  - **Next:** the system is installed at the EMO office and tested by its staff before the defense (planned October 13 to 31, 2026) **[TO CONFIRM dates]**.
+  - **Testing with the EMO:** a 3-day pilot on the temporary online version (October 22 to 24, 2026), then the user evaluation on November 20, 2026 (usability test, SUS and ISO/IEC 25010) with three users, one per role.
 
 ---
 
@@ -112,7 +112,7 @@ It replaces the EMO's hand-typed schedule spreadsheet and its scattered way of t
 - **Subject:** Capstone 2 (continuation of Capstone 1)
 - **Adviser:** Prof. Teresita C. Alcantara
 - **Institution:** New Era University, College of Informatics and Computing Studies
-- **Year:** 2026. The Capstone 2 defense is in the first week of November 2026 **[TO CONFIRM date]**
+- **Year:** 2026. The Capstone 2 defense date isn't set yet (it moved past the first week of November) **[TO CONFIRM date]**
 
 ## C.2 Background of the study (facts to build on)
 
@@ -146,7 +146,7 @@ It replaces the EMO's hand-typed schedule spreadsheet and its scattered way of t
 5. How can the office tell, objectively and with reasons, which prepared events need attention?
 6. How can the office get schedule and preparation statistics, reports and records without manual work?
 7. How can the office's data be kept secure and recoverable on a system hosted on a single laptop?
-8. How do the EMO's users rate the system's quality and usability? **[TO CONFIRM instrument: SUS or ISO/IEC 25010, see E.11]**
+8. How do the EMO's users rate the system's quality and usability? (Usability test, SUS and ISO/IEC 25010; see E.11.)
 
 ## C.4 Objectives (suggested Capstone 2 version)
 
@@ -897,18 +897,18 @@ Run once by the developer or Administrator: `php artisan schedule:import <file.x
 3. **Load check:** response times with a few hundred events.
 4. **Pre-defense audit:** a full review of anything that could fail, confuse a user or look unfinished.
 
-**User evaluation (planned)**
-- **When:** during the pilot at the EMO, after 1 to 2 weeks of real use. **[TO CONFIRM]**
+**User evaluation (done November 20, 2026)**
+- **When:** November 20, 2026, after the 3-day pilot (October 22 to 24).
 - **Who:**
-  - all EMO members, by total enumeration, since there are only four main members (the Director, the Ministrong Tagasubaybay and two others) **[TO CONFIRM the other two positions]**
+  - three EMO users, one per role (Administrator, Officer and Staff), chosen on purpose because they use the system (purposive sampling)
   - IT experts as additional evaluators, if the adviser requires them **[TO CONFIRM]**
 - **How:**
-  1. Respondents do the usability test: 17 task scenarios based on Appendix F, on the MacBook with the demo data, with a 1-to-5 ease rating after each task (`docs/paper/chapter-4/usability-test.html`).
-  2. They answer the SUS (`sus-questionnaire.html`), added October 30, 2026 because the prof asked for usability testing questions.
+  1. Respondents do the usability test: 17 task scenarios based on Appendix F, with the duration in seconds and a 5-to-1 ease rating after each task (`docs/paper/chapter-4/usability-test.html`). The Administrator and Officer used the MacBook with the demo data; the Staff member used a phone with the online version and a practice account (removed November 24).
+  2. They answer the SUS (`sus-questionnaire.html`), added October 30, 2026 because the prof asked for usability testing questions. The form is the all-positive version (revised November 18 after the adviser's feedback), scored 2.5 × (sum of the 10 ratings − 10), with nothing reversed (Sauro & Lewis, 2011).
   3. They answer the ISO/IEC 25010 questionnaire (the adviser's choice, October 28, 2026): `iso25010-questionnaire.html`, 22 statements on 7 characteristics, plus profile and comments.
-  4. All answers go into `docs/paper/chapter-4/evaluation-scoring.xlsx`, which computes the completion rate, the means, the SUS scores and the chart.
+  4. All answers go into `docs/paper/chapter-4/evaluation-scoring.xlsx` (set up for the three respondents), which computes the completion rate, the means, the SUS scores and the chart.
 
-**Option 1: System Usability Scale (SUS).** *(Used, together with ISO/IEC 25010: the prof asked for usability testing questions on October 30, 2026.)* The standard 10 statements, rated 1 (strongly disagree) to 5 (strongly agree):
+**Option 1: System Usability Scale (SUS).** *(Used, together with ISO/IEC 25010: the prof asked for usability testing questions on October 30, 2026.)* The form uses the **all-positive version** (all 10 statements positive; see `sus-questionnaire.html`). The standard statements below are for reference only, rated 1 (strongly disagree) to 5 (strongly agree):
 1. I think that I would like to use this system frequently.
 2. I found the system unnecessarily complex.
 3. I thought the system was easy to use.
@@ -1106,7 +1106,7 @@ Use the screenshots in Appendix G as figures. They were taken from the **demo da
 
 ## G.2 Automated test results
 
-All **113 test cases (556 checks) pass** (last run November 14, 2026). The tests run on a temporary in-memory database.
+All **113 test cases (556 checks) pass** (last run December 1, 2026). The tests run on a temporary in-memory database.
 
 | Test file | Cases | What it checks |
 |---|--:|---|
@@ -1211,15 +1211,15 @@ This ran during the audit on October 7, 2026: a MacBook (Apple silicon) running 
 - **Analytics, This year 2026 (October 23, 2026):** 372 events: 89 upcoming, 0 ongoing, 281 completed, 2 cancelled; 10 rescheduled; all 372 internal (the sheet has no type column). Most active venues: University Hall 108, IS MPH 47, PSB MPH 46, SOM Building 43, NEU Open Field 16.
 - **Readiness:** no real event is marked "EMO prepares this event" yet, so there are no real readiness labels yet; they can come from the pilot.
 
-## G.8 User evaluation results **[TO FILL IN after the pilot]**
+## G.8 User evaluation results **[TO FILL IN from evaluation-scoring.xlsx]** (answered November 20, 2026)
 
 Don't let an AI write this section before the real data exists. Templates:
 
 | Respondent group | Number |
 |---|---|
-| EMO Administrator(s) | [ ] |
-| EMO Officers | [ ] |
-| EMO Staff | [ ] |
+| EMO Administrator(s) | 1 |
+| EMO Officers | 1 |
+| EMO Staff | 1 |
 | IT experts (if required) | [ ] |
 
 | Characteristic or SUS result | Mean | Interpretation |

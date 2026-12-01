@@ -283,18 +283,18 @@ All 8 phases done. All 4 required features delivered. Full stack working end-to-
 - [x] Every Capstone 1 figure and appendix redone for Capstone 2 (2026-10-10): prototyping model, network topology, DFD level 1, class diagram, two more sequence diagrams, Gantt chart, system flowcharts, site maps and wireframes for each role, API endpoint table (checked against the route list), database schema SQL (tested on an empty database), source code of the system's 10 key modules in the Capstone 1 layout (copied from the files, checked line by line); descriptions in Diagram_Descriptions.md and Table_Descriptions.md. SDLC settled as the Prototyping Model, as in Capstone 1
 - [ ] Settle the open items in Appendix I of the paper reference with the adviser (title, section, how to count the features, SDLC model, survey format and respondents)
 - [ ] Split the chapters among the team; everyone works from the paper reference (Part A plus their chapter's part)
-- [ ] After the pilot: fill in the user evaluation results (Part G.8) and finalize the conclusions
+- [ ] Type the November 20 answers into `docs/paper/chapter-4/evaluation-scoring.xlsx` (set up for the three respondents), fill in G.8 and Tables 4.6–4.8, then finalize the conclusions
 
-**Capstone 2 defense (1st week of November, on the MacBook, with the EMO's shared data)**
+**Capstone 2 defense (date to be announced; it moved past the first week of November. On the MacBook, with the EMO's shared data)**
 - [ ] Mark 3–4 real upcoming events "EMO prepares" and add their real tasks, with owners and due dates. Tanging Pagtitipon and Medical Technology Enhancement Program are already marked but have no tasks since the sample-task cleanup
 - [ ] Data fixes are left to the EMO after the install (they'll bring their latest sheet): which events are external, odd imported times (e.g. "Recognition/Dry Run" at 1:30 AM), the 11 old "Resched/Moved" rows (the importer merges these), the 13 same-venue overlaps, department synonyms like "CON" / "College of Nursing"
 
 **Features (check with the adviser first)**
 - [x] Venue double-booking warning: warn (not block) when an event overlaps another booking in the same venue and room, and mark clashes on the Schedule
 - [x] Professor: more than 4 features are allowed if they fit the system and the client's needs
-- [ ] Still open: the user-testing survey format (ISO 25010 or SUS?); email notifications (the client asked; needs internet access and a sending account); whether comments/tagging and an audit trail belong in Capstone 2 or future work
+- [ ] Still open (the survey format is settled: a usability test, the SUS and ISO/IEC 25010): email notifications (the client asked; needs internet access and a sending account); whether comments/tagging and an audit trail belong in Capstone 2 or future work
 
-**Office install (planned 2026-10-09; on hold while the team writes the paper)**
+**Office install (planned 2026-10-09; not needed for now: since 2026-11-16 the EMO tests on the online version instead of its laptop)**
 - How it works: install on one laptop only (the server: database, documents, backups). Other laptops and phones open it in a browser and install nothing. Data is shared through the one database, but other screens show a change only when their page loads (no live push). The server laptop must stay on and awake. It works only on the same network, by design
 - [ ] Wi-Fi test: in the EMO office on the university Wi-Fi, run `start.command` on the MacBook and open the printed address on a phone on the same Wi-Fi. If it loads, use the university Wi-Fi and ask IT for a fixed address for the laptop. If it's blocked (client isolation), get a small Wi-Fi router for the office; otherwise use it only on the server laptop. Cloud hosting or tunnels break the LAN-only rule
 - [x] "Office mode" (2026-10-19), so the EMO never opens a terminal (`office/`):
@@ -308,9 +308,10 @@ All 8 phases done. All 4 required features delivered. Full stack working end-to-
 - [ ] Optional: auto-refresh on Home and the event panel (every minute and when the tab is opened again), so other screens catch up without pressing refresh
 - [ ] One-page guide for the EMO: how to open it, the address for other devices, keep the laptop on and plugged in, the USB backup, who to contact (group-mate task)
 
-**Pilot and user testing (before the defense: planned Oct 13–15 install, Oct 15–27 pilot, Oct 27–31 survey, per the Gantt chart)**
-- [ ] Install on the EMO's Windows laptop with their latest data, and point `BACKUP_PATH` at a USB drive or second disk. Try `start.bat` there first: finding Laragon's PHP and applying database changes are new and haven't run on Windows yet. Also check uploads up to 10 MB
-- [ ] Let the EMO use it for 1–2 weeks, then run the survey (test scenarios and questionnaire once the format is confirmed)
+**Pilot and user testing (done)**
+- [x] Pilot on the temporary online version instead of the laptop install: set up 2026-10-21, EMO used it 2026-10-22 to 24
+- [x] User evaluation 2026-11-20: three users, one per role. The Administrator and Officer used the MacBook with the demo data; the Staff member used a phone with the online version and a practice account (removed 2026-11-24)
+- [ ] **Online version: Aiven's free MySQL is powered off and deleted on 2026-12-21.** Decide before then: move the database (TiDB Cloud's free plan is MySQL-compatible and wakes up by itself) or let the online version end
 
 ---
 
@@ -336,3 +337,8 @@ All 8 phases done. All 4 required features delivered. Full stack working end-to-
 - 2026-10-19: Office mode runs on PHP's built-in web server (port 8000) rather than Laragon's Apache, as first planned. The built-in server is what the launchers already use and what was tested; Apache would need settings (document root, upload limits, rewrite rules) that couldn't be checked on Windows before the install. One request at a time is enough for a small office. Laragon still provides PHP and MySQL.
 - 2026-11-14: The EMO asked about a pencil-booking feature (building admins add tentative venue holds that the EMO confirms), then decided they don't need it because it would complicate things. Not built; nothing in the system or the paper changes. Pencil bookings stay a note in an event's Remarks, as in the EMO's sheet.
 - 2026-11-14: The EMO asked for date and venue filtering on the Schedule (they didn't want to scroll to reach a month) and for "Busiest venues" on Analytics to say "Most active venues". Added a Month and a Venue dropdown next to the type filter, styled like "Past years" (green when chosen); the Schedule still opens on the whole year, like their sheet. An event shows in every month it runs in; "Other / not listed" finds places typed in. The export follows all the filters. Considered and rejected: a "Filters" button (hides the filters) and Excel-style column-header filters (phones have no headers). 113 tests, 556 checks.
+- 2026-11-16: The Accounts page counted deactivated accounts in its role totals (online: "12 total" while the Active list showed 3). The header now counts active accounts by role and shows deactivated ones separately; it reads as before when all accounts are active. Also: the EMO's laptop is out of the picture for now, since the EMO tests on the online version.
+- 2026-11-19: The group revised the evaluation forms (all-positive SUS after the adviser's feedback; usability tasks 2, 4 and 5 use the "CAS Seminar"; four ISO statements reworded); the scoring sheet's SUS formula was changed to 2.5 × (sum − 10). The Officer's Export menu ran off the right edge of the screen; it now opens to the left when there's no room.
+- 2026-11-20: The EMO answered the usability test, SUS and ISO/IEC 25010 forms (three users, one per role). In task 2 on the MacBook, Safari's time box showed gray placeholder digits and said "Invalid value" when the time was typed.
+- 2026-11-24: The event form's time boxes are now text boxes that read typed times ("1:00 PM", "1pm", "13:00"); a 1-to-12 time without AM or PM is refused, so it can't be saved as morning by mistake. Every password box got a show/hide eye (Edge's own eye hidden). Screenshots 01, 02, 03, 07, 08, 13 and 29 retaken. Online practice data removed, the MacBook switched back to the real data, and the scoring sheet set to the three respondents. Appendix D's code was re-pasted from a clean Word copy (Google Docs had turned text between two "$" signs into math).
+- 2026-12-01: Guides brought up to date for the finished evaluation; tests run again (113 tests, 556 checks, all pass).

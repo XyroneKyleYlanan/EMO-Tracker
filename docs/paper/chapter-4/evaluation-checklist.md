@@ -1,6 +1,6 @@
 # Evaluation Checklist: Usability Test, SUS and ISO/IEC 25010
 
-**Status (November 19, 2026):** the group revised the forms (November 16 to 19): the SUS is now the all-positive version, usability tasks 2, 4 and 5 use the "CAS Seminar", and four ISO statements are in plainer words. The printable versions are the `_FINAL` PDFs, and the scoring sheet matches them (including the new SUS formula). All 17 tasks were run again on fresh demo data and work. **The EMO answers the forms on November 20, 2026.** The Administrator and Officer use the MacBook (localhost, demo data); Staff uses a phone with the online version, which has a practice event and practice account for tasks 14 to 17 (tested on a phone-sized screen on November 19).
+**Status (December 1, 2026): the evaluation is done.** The EMO answered all three forms on **November 20, 2026**: three users, one per role. The Administrator and Officer used the MacBook (localhost, demo data), and the Staff member used a phone with the online version and a practice account. Afterwards (November 24), the online practice data was removed and the MacBook was switched back to the EMO's real data. `evaluation-scoring.xlsx` is set up for exactly these three respondents. **Next:** type the answers in (Section 4).
 
 These files are the latest versions. If anyone changes a form's wording, change both the HTML file and the `_FINAL` PDF, and make the same change in `evaluation-scoring.xlsx` (task names, ISO statements, and the SUS formula if the SUS changes).
 
@@ -16,18 +16,18 @@ Files, all in this folder:
 
 ---
 
-## 1. Before the visit
+## 1. Before the visit (done)
 
-- [ ] The adviser (and the prof) approve the three forms. Make any wording change in both the form and `evaluation-scoring.xlsx`.
-- [ ] Ask the adviser whether the evaluation date leaves enough time to write the results before the defense.
+- [x] The adviser (and the prof) approve the three forms. Make any wording change in both the form and `evaluation-scoring.xlsx`.
+- [x] Ask the adviser whether the evaluation date leaves enough time to write the results before the defense.
 - [x] Put the November 14 update (the Schedule filters) on the online version, emo-tracker-one.vercel.app, so the EMO can try it before answering the questionnaires. Done November 14.
 - [x] Prepare the online version for the Staff session: the practice account `anna.staff@emo.test` / `password123` is active again, and the practice event "Freshmen Orientation 2026" (December 3, typed location "Practice event (usability test)") has her 5 tasks, including "Print ID lanyards". Done November 19.
-- [ ] The morning of the visit, open emo-tracker-one.vercel.app on the Staff phone. If every page says "Server Error", the database is off: power it on in Aiven, then log in as Anna to check her Home shows 2 open tasks. Log out again.
-- [ ] Set a time with the EMO: 3 users (one Administrator, one Officer, one Staff), about 40 minutes each.
-- [ ] Print for each user: their role's task sheet and closing questions page, the SUS and the ISO questionnaire, plus 2 spares of each. Print the observers' guide (page 1 of the usability test).
-- [ ] Bring the MacBook and its charger, a phone with mobile data or Wi-Fi for the Staff user (online version), a stopwatch (any phone) and pens.
+- [x] The morning of the visit, open emo-tracker-one.vercel.app on the Staff phone. If every page says "Server Error", the database is off: power it on in Aiven, then log in as Anna to check her Home shows 2 open tasks. Log out again.
+- [x] Set a time with the EMO: 3 users (one Administrator, one Officer, one Staff), about 40 minutes each.
+- [x] Print for each user: their role's task sheet and closing questions page, the SUS and the ISO questionnaire, plus 2 spares of each. Print the observers' guide (page 1 of the usability test).
+- [x] Bring the MacBook and its charger, a phone with mobile data or Wi-Fi for the Staff user (online version), a stopwatch (any phone) and pens.
 
-## 2. On the day: set up the MacBook (10 minutes, before the EMO arrives)
+## 2. On the day: set up the MacBook (done November 20; kept for a re-run)
 
 The Administrator and Officer sessions use the **demo data**, never the EMO's real schedule. The empty demo database (`emo_tracker_demo`) already exists. (The Staff session is on the phone with the online version; nothing to set up on the MacBook for it.)
 
@@ -44,7 +44,7 @@ The Administrator and Officer sessions use the **demo data**, never the EMO's re
    ```
 4. Double-click `start.command`. Log in as `admin@emo.test` / `password123` to check.
 5. **Before the Administrator and before the Officer:** run step 3 again, so each starts with the same data.
-6. **After the last user:** close the Terminal windows, change `.env` back to `DB_DATABASE=emo_tracker`, and run the step 2 command again. It must say `emo_tracker`.
+6. **After the last user:** close the Terminal windows, change `.env` back to `DB_DATABASE=emo_tracker`, and run the step 2 command again. It must say `emo_tracker`. (Done November 24: 391 events and 10 accounts, checked.)
 
 ## 3. Each session, in this order
 
@@ -56,11 +56,11 @@ The Administrator and Officer sessions use the **demo data**, never the EMO's re
 
 ## 4. After the visit
 
-- [ ] **Online cleanup:** tell Xyrone, so the practice event "Freshmen Orientation 2026" is deleted from the online version and `anna.staff@emo.test` is deactivated again.
-- [ ] Type the answers into `evaluation-scoring.xlsx`: the Usability test, SUS, ISO ratings, Respondents and Comments tabs. Check every number against the paper forms.
-- [ ] **Chapter 3:** write the evaluation method section (the "[ADD THE EVALUATION METHOD SECTION]" placeholder). Headings and facts: guide Section 6. Use the real date.
-- [ ] **Chapter 4, Objective 4:** Table 4.6 (usability test), Table 4.7 and Figure 4.27 (ISO/IEC 25010), Table 4.8 (SUS), the comments, the problems found, the limits, and "Overall, Objective 4 was met" only if the results support it. Order and layouts: guide Section 5.4.
-- [ ] **Figures 3.1 and G.2:** if the evaluation happens in November, Xyrone updates "pilot and evaluation (Oct 2026)" and adds the evaluation date to the Gantt chart.
+- [x] **Online cleanup:** the practice event "Freshmen Orientation 2026" was deleted from the online version and `anna.staff@emo.test` deactivated again. Done November 24.
+- [ ] Type the answers into `evaluation-scoring.xlsx`: the Usability test, SUS, ISO ratings, Respondents and Comments tabs. It has exactly three respondents (1 = Administrator, 2 = Officer, 3 = Staff); if the forms are numbered differently, change the numbers to match. Check every number against the paper forms.
+- [ ] **Chapter 3:** write the evaluation method section (the "[ADD THE EVALUATION METHOD SECTION]" placeholder). Headings and facts: guide Section 6. Use the real date (November 20, 2026).
+- [ ] **Chapter 4, Objective 4:** Table 4.6 (usability test), Table 4.7 and Figure 4.27 (ISO/IEC 25010), Table 4.8 (SUS), the comments, the problems found (facts in guide Section 5.4), the limits, and "Overall, Objective 4 was met" only if the results support it. Order and layouts: guide Section 5.4.
+- [ ] **Figures 3.1 and G.2 and p. 40:** Xyrone adds the evaluation (November 20) and the new defense date once it is set.
 - [ ] **Appendix B:** add the three blank forms (each HTML file has a Copy button). Add their names under Appendix B in the table of contents.
 - [ ] **Appendix C:** the answered forms or their summary, with no names.
 - [ ] **Chapter 5:** summary, conclusions and recommendations (guide Section 7).
@@ -69,4 +69,4 @@ The Administrator and Officer sessions use the **demo data**, never the EMO's re
 ## 5. Still waiting for the EMO's answer (not the forms)
 
 - The number of main members and their positions: pp. 8, 11, 29–30, 36, 38–39, 53, 57, and the org chart (Figure G.1).
-- How the pilot ran (the temporary online version) and where the backups go: pp. 21, 55.
+- Where the backups go: pp. 21, 55.
