@@ -112,7 +112,7 @@ It replaces the EMO's hand-typed schedule spreadsheet and its scattered way of t
 - **Subject:** Capstone 2 (continuation of Capstone 1)
 - **Adviser:** Prof. Teresita C. Alcantara
 - **Institution:** New Era University, College of Informatics and Computing Studies
-- **Year:** 2026. The Capstone 2 defense date isn't set yet (it moved past the first week of November) **[TO CONFIRM date]**
+- **Year:** 2026. The Capstone 2 defense is the week of December 7, 2026 (the exact day is set by the school)
 
 ## C.2 Background of the study (facts to build on)
 
@@ -273,8 +273,8 @@ Compare EMO Tracker with the tools the EMO could otherwise use. **Check every cl
 | Oct 6, 2026 | Phase 10, client consultation 2 **[TO CONFIRM format]** | Client asked to remove budget, to show cancelled/ongoing/rescheduled events, to classify Internal/External (visible on the Schedule) and for status analytics. The professor allowed more than 4 features. Built the status lifecycle, the reschedule mark, the event types, the new analytics and the double-booking warning |
 | Oct 7, 2026 | Pre-defense audit | Reviewed the whole system for anything that could fail, confuse a user or look unfinished; fixed the findings (see G.6) |
 | Oct 19, 2026 | Consultation **[TO CONFIRM with whom]** | Suggested shorter remarks on the Schedule, colors for Internal and External, a type filter, and a CSV option for the export (the professor). All four were added, and the paper figures were updated |
-| Oct 20 onward, 2026 | Installation, pilot and evaluation **[TO CONFIRM end date and survey date]** | Installed on the EMO's Windows laptop on Oct 20 (office mode, with the EMO's latest sheet and real accounts). Because some NEU PCs are on a different network, the EMO's testing started on Oct 21 through a temporary online version, approved by the adviser and professor for testing only. Survey after the testing |
-| Early Nov 2026 | Capstone 2 defense | Presented on a MacBook with the EMO's shared data |
+| Oct 20 to Nov 20, 2026 | Installation, pilot and evaluation | Installed on the EMO's Windows laptop on Oct 20 (office mode, with the EMO's latest sheet and real accounts). Because some NEU PCs are on a different network, the EMO's testing started on Oct 21 through a temporary online version, approved by the adviser and professor for testing only. Pilot Oct 22 to 24. User evaluation on Nov 20 (usability test, SUS and ISO/IEC 25010; three users, one per role). Refinements from the EMO's feedback Nov 14 to 24 (Schedule filters, typed times, show-password eye) |
+| Week of Dec 7, 2026 | Capstone 2 defense | Presented on a MacBook with the EMO's shared data |
 
 - **Requirements gathering:**
   - consultations with the EMO (above)
@@ -887,7 +887,7 @@ Run once by the developer or Administrator: `php artisan schedule:import <file.x
 - **Updating:** `git pull`, `composer install`, `npm install`, then start the app as usual; the start file applies database changes itself.
 - **No internet needed** after installation; everything runs on the LAN.
 - **Network topology:** a star. Every device connects through one Wi-Fi access point (the university Wi-Fi or an office router) to the server laptop, with a USB drive on the server for backups (network topology diagram, Appendix G).
-- **Before the defense:** install it on the EMO's Windows laptop with their latest data, point `BACKUP_PATH` to a USB drive, and run a pilot of about 2 weeks, so the evaluation results are ready for the defense (planned October 13 to 31). **[TO CONFIRM dates]**
+- **What happened:** installed on the EMO's Windows laptop on October 20, 2026. Because some NEU PCs were on a different network, the pilot (October 22 to 24) and the Staff session of the evaluation (November 20) used a temporary online copy, approved for testing only; the system itself is designed to run on the office LAN. Point `BACKUP_PATH` to a USB drive on the office laptop.
 
 ## E.11 Testing and evaluation plan
 
@@ -1239,7 +1239,7 @@ Don't let an AI write this section before the real data exists. Templates:
 | 7. Records | PDF report, Excel export, documents | Screenshots 18, 25, 26; DocumentAndReportTest, ScheduleExportTest |
 | 8. Security and backups | Roles, tokens, login limit, backups | E.9; screenshots 02, 03, 13, 24, 28, 29; AccessControlTest, BackupTest |
 | 9. Existing data | Spreadsheet import, text cleanup | G.7; screenshot 27; ScheduleImportTest, ScheduleTidyTest |
-| 10. Evaluation | Pilot and survey | G.8 **[TO FILL IN]** |
+| 10. Evaluation | Pilot (Oct 22 to 24) and user evaluation (Nov 20) | G.8 **[TO FILL IN]** |
 
 ---
 
@@ -1251,7 +1251,7 @@ EMO Tracker was developed for the EMO in two stages.
 - **Capstone 1** built event planning, task tracking, rule-based readiness classification and reports.
 - **Capstone 2** reworked the system around the office's real schedule and feedback. It added a sheet-style Schedule, managed venues with an overlap warning, automatic event statuses, internal and external events, schedule analytics, data import and export, and automatic backups.
 - The system was checked with 113 automated tests, browser walkthroughs, a load check and a pre-defense audit.
-- It was installed at the EMO office and evaluated by the office's users before the defense **[TO FILL IN the results after the pilot]**.
+- It was installed at the EMO office (October 20, 2026), piloted (October 22 to 24) and evaluated by three EMO users on November 20, 2026 **[TO FILL IN the results from evaluation-scoring.xlsx]**.
 
 ## H.2 Conclusions (draft: finalize after the evaluation)
 
