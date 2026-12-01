@@ -172,7 +172,7 @@ The Administrator's wireframes show the Home page, the Schedule, the new event f
 
 ### Figure G.1 - Events Management Office Chart
 
-Figure G.1 shows the organizational chart of the Events Management Office (EMO), the client of EMO Tracker. The Director heads the office, with the Ministrong Tagasubaybay below. The Secretary works alongside the Ministrong Tagasubaybay, and five Tech Support members work under the Secretary.
+Figure G.1 shows the organizational chart of the Events Management Office (EMO), the client of EMO Tracker. The Director heads the office, with the Ministrong Tagasubaybay below. Under the Ministrong Tagasubaybay are two Staff members and three Sound Operators. The shaded boxes mark the four members who use EMO Tracker: the Director, the Ministrong Tagasubaybay and the two Staff members; the Sound Operators don't use the system.
 
 ### Figure G.2 - Gantt Chart
 

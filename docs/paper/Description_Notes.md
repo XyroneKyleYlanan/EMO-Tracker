@@ -167,7 +167,7 @@ Each note became about one sentence, in the writer's own words. Do the same with
 ## Appendix G: 1–2 sentences each
 
 ### Figure G.1 - Events Management Office Chart
-- The EMO's structure: Director at the top → Ministrong Tagasubaybay below; the Secretary beside them; 5 Tech Support under the Secretary
+- The EMO's structure (confirmed by the EMO, December 1, 2026): Director at the top → Ministrong Tagasubaybay below → 2 Staff and 3 Sound Operators (7 people). The 4 system users (Director, Ministrong Tagasubaybay, 2 Staff) are shaded; the Sound Operators don't use the system
 
 ### Figure G.2 - Gantt Chart
 - The whole project, Feb–Nov 2026: Capstone 1 rows kept, Capstone 2 added in the same phases, plus implementation and evaluation

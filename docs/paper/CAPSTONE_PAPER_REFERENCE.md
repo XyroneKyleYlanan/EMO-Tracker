@@ -49,7 +49,7 @@
 
 It replaces the EMO's hand-typed schedule spreadsheet and its scattered way of tracking tasks.
 
-- **Users:** the EMO's four main members (the Director, the Ministrong Tagasubaybay and two others; **[TO CONFIRM the other two positions]**), in three roles:
+- **Users:** the four EMO members who use the system (the Director, the Ministrong Tagasubaybay and two Staff members), in three roles:
   - **Administrator:** owns the schedule, the venues and the user accounts.
   - **Officer:** prepares events, through tasks, documents, reports and analytics.
   - **Staff:** works on and updates their own tasks.
@@ -118,7 +118,7 @@ It replaces the EMO's hand-typed schedule spreadsheet and its scattered way of t
 
 **The office**
 - The EMO organizes and oversees NEU events (for example Foundation Day, orientations, sports fests, recognition nights and inter-college competitions). It also keeps the schedule of NEU events and venue bookings.
-- It has four main members: the Director, the Ministrong Tagasubaybay and two others **[TO CONFIRM their positions]**. All of them handle events.
+- It has seven people (confirmed by the EMO, December 1, 2026): the Director, the Ministrong Tagasubaybay, two Staff members and three Sound Operators. The four who handle events use the system: the Director, the Ministrong Tagasubaybay and the two Staff members. The Sound Operators don't use it.
 
 **How the EMO keeps its schedule (studied in Capstone 2)**
 - **One shared spreadsheet.** The schedule is a Google Sheets file typed by hand: one tab per year, rows colored by building, and seven columns (Date, Time, Event, Department, Venue, Control #, Remarks). The 2026 tab had about 330 rows.

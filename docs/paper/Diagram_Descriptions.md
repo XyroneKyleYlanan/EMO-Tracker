@@ -168,7 +168,7 @@ Completion is applied automatically at the start of every request to the system,
 
 **File:** [diagrams/org-chart.png](diagrams/org-chart.png) (source: [diagrams/src/org-chart.svg](diagrams/src/org-chart.svg))
 
-The organizational chart shows the structure of the Events Management Office (EMO), the client of EMO Tracker. The Director heads the office, with the Ministrong Tagasubaybay below. The Secretary works alongside the Ministrong Tagasubaybay and oversees five Tech Support members. Number this figure where it appears in the paper (it is usually placed in Chapter 1, with the description of the client, or in Chapter 3).
+The organizational chart shows the structure of the Events Management Office (EMO), the client of EMO Tracker. The Director heads the office, with the Ministrong Tagasubaybay below. Under the Ministrong Tagasubaybay are two Staff members and three Sound Operators (seven people in all). The shaded boxes mark the four who use EMO Tracker; the Sound Operators don't use the system. Confirmed by the EMO on December 1, 2026. Number this figure where it appears in the paper (it is usually placed in Chapter 1, with the description of the client, or in Chapter 3).
 
 ---
 

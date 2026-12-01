@@ -68,5 +68,5 @@ The Administrator and Officer sessions use the **demo data**, never the EMO's re
 
 ## 5. Still waiting for the EMO's answer (not the forms)
 
-- The number of main members and their positions: pp. 8, 11, 29–30, 36, 38–39, 53, 57, and the org chart (Figure G.1).
+- ~~The number of members and their positions~~ Confirmed December 1: seven people (Director, Ministrong Tagasubaybay, two Staff, three Sound Operators), four of whom use the system. Fixes: guide Section 8; Figure G.1 redrawn.
 - Where the backups go: pp. 21, 55.
