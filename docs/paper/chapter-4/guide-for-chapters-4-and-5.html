@@ -36,11 +36,12 @@
 <body>
 
 <h1>Guide for Making Chapters 4 and 5</h1>
-<p class="subtitle">EMO Tracker (Capstone 2). Updated December 1, 2026: the evaluation is done (November 20), the defense is the week of December 7, and the open items rechecked against the December 1 paper PDF (9:13 PM version).</p>
+<p class="subtitle">EMO Tracker (Capstone 2). Updated December 2, 2026: the evaluation is done (November 20), the defense is the week of December 7, the open items were rechecked against the December 1 paper PDF (9:13 PM version), and the appendix fixes are in.</p>
 
 <div class="new">
 <b class="t">What changed in this version</b>
 <ul>
+<li><b>December 2: the appendix fixes are in.</b> The group added the <b>tasks</b> table to the Data Dictionary, changed both manual phrases to "all events on the schedule in the next 7 days", and corrected the Director's name in Appendix C. Both rows are now out of Section 8.</li>
 <li><b>December 1: the evaluation is done; here is what is left.</b> The EMO answered all three forms on <b>November 20, 2026</b>: three users, one per role (Administrator and Officer on the MacBook with the demo data, Staff on a phone with the online version). The scoring sheet is now set up for exactly these three (1 = Administrator, 2 = Officer, 3 = Staff); next, type the answers in and write Tables 4.6 to 4.8 (Section 5). Problems found and what was done about them are in Section 5.4. After the evaluation (November 24), the time boxes accept typed times like "1:00 PM" and every password box has a show/hide eye; Figures 4.6, 4.7, 4.22 and 4.26 and the wireframes were replaced. Tests run again on December 1: still <b>113 test cases, 556 checks, all passed</b>. Sections 1 and 8 were rechecked against the November 14 PDF: what is still open is listed there, including the missing Sauro and Lewis (2011) reference.</li>
 <li><b>November 19: the group revised the forms.</b> The SUS is now the <b>all-positive version</b> (all 10 statements positive, rated 5 = Strongly Agree down to 1 = Strongly Disagree), so it is scored differently: see Section 5. Usability tasks 2, 4 and 5 now use the <b>"CAS Seminar"</b> (add it, move it to the Friday after, mark it cancelled), and four ISO statements (3, 18, 19 and 21) are in plainer words. The printable forms are the <code>_FINAL</code> PDFs, and <code>evaluation-scoring.xlsx</code> now matches them. All 17 tasks were run again on fresh demo data and work. <b>The EMO answers on November 20:</b> Administrator and Officer on the MacBook, Staff on a phone with the online version (practice account and event added November 19; Staff tasks 14 to 17 tested there).</li>
 <li><b>November 14: the EMO asked for filters.</b> The Schedule now has a Month and a Venue filter, and Analytics says <b>"Most active venues"</b> instead of "Busiest venues". Screenshots 06, 15, 17, 19, 20 and 30 were retaken (17 and 19 are Figures 4.10 and 4.12; they still showed the older Schedule), and the site maps (Figures E.1 to E.3) now show the filters. Usability task 16 now uses the Month and Venue filters ("Find all the events at University Hall this month"). New test run: <b>113 test cases, 556 checks, all passed</b> (Objective 3 now has 41).</li>
@@ -84,7 +85,7 @@
 <tr><td>Chapter 4: Objective 4</td><td class="done">Objective sentence; Tables 4.1 to 4.5 with their paragraphs</td><td><b>The user evaluation</b>: Tables 4.6 to 4.8, Figure 4.27 and the rest of Section 5.4 (the "LAST PART" notes on p. 107); the closing placeholder (p. 108)</td></tr>
 <tr><td>Chapter 5</td><td></td><td>Not started (Section 7)</td></tr>
 <tr><td>References</td><td class="done">All entries, including Sauro and Lewis</td><td>Add IBM (n.d.) for the TCER (Section 8)</td></tr>
-<tr><td>Appendices</td><td class="done">Figures G.1 and G.2, the code, the manuals, the wireframes</td><td>Appendix B: the three blank forms; Appendix C: the answered forms or their summary, with no names; the Data Dictionary's missing tasks table and one manual phrase (Section 8)</td></tr>
+<tr><td>Appendices</td><td class="done">Figures G.1 and G.2, the code, the manuals, the wireframes, the Data Dictionary (with the tasks table)</td><td>Appendix B: the three blank forms; Appendix C: the answered forms or their summary, with no names</td></tr>
 </table>
 
 <h2>2. Outline of Your Chapter 4</h2>
@@ -341,8 +342,6 @@ If your adviser prefers to keep "To", keep it in all five. In <b>Chapter 1</b>, 
 <tr><td>Chapter 5</td><td>Conclusions and Recommendations</td><td>Section 7, after Objective 4</td></tr>
 <tr><td>70</td><td>"[Opening paragraphs say the chapter presents...]"</td><td>The Chapter 4 opening, written last</td></tr>
 <tr><td>88, 92, 93</td><td>"maintain a complete, printable record", "strict deletion rules ensure", "dictates their permissions"</td><td>Reword in your own words (Turnitin's AI check flags this style)</td></tr>
-<tr><td>Appendices, Data Dictionary (pp. 131 to 137)</td><td>The <b>tasks</b> table is missing: it goes users, events, buildings, venues, documents, settings (54 columns), but p. 44 of the paper says all 64 columns of the seven main tables</td><td>Open <code>docs/paper/tables/data-dictionary.html</code>, copy the "Table: tasks" rows (10 fields, from id to updated_at) and paste them between the events rows and "buildings", with a "tasks" row like the other table names</td></tr>
-<tr><td>Appendices, E.9 user manuals (Administrator and Officer, Step 2)</td><td>"Next 7 days: all events on the schedule this week" (the section shows the next 7 days, not the calendar week; "This week" means the calendar week only on Analytics)</td><td>Find and replace both: <i>all events on the schedule this week</i> &rarr; <i>all events on the schedule in the next 7 days</i></td></tr>
 <tr><td>References</td><td>Add, between Hyzy and JosephNg</td><td>IBM. (n.d.). <i>Test execution states</i>. IBM Engineering Test Management 7.0.2 documentation. https://www.ibm.com/docs/SSYMRC_7.0.2/com.ibm.rational.test.qm.doc/topics/c_execution_verdicts.html</td></tr>
 </table>
 
