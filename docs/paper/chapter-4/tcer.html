@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EMO Tracker Test Case Execution Records (TCER)</title>
+<style>
+  @page { size: Letter landscape; margin: 0.5in 0.5in; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; max-width: 1050px; margin: 24px auto; padding: 0 20px; font-size: 10pt; line-height: 1.35; }
+  .how { font-size: 13px; background: #fff8e1; border: 1px solid #e6d9a8; padding: 12px 16px; border-radius: 6px; line-height: 1.5; }
+  .how ol { margin: 6px 0 0; padding-left: 20px; }
+  button { font: bold 14px Arial, sans-serif; background: #0a5c3a; color: #fff; border: 0; border-radius: 6px; padding: 9px 16px; cursor: pointer; margin: 12px 8px 12px 0; }
+  .done { color: #0a5c3a; font-weight: bold; }
+  .part { border: 2px dashed #bbb; padding: 18px; margin-bottom: 18px; }
+  h1 { font-size: 14pt; text-align: center; margin: 0 0 2pt; }
+  .sub { text-align: center; margin: 0 0 10pt; }
+  h2 { font-size: 12pt; margin: 12pt 0 5pt; }
+  p { margin: 3pt 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 9pt; margin: 4pt 0 8pt; }
+  td, th { border: 1px solid #000; padding: 3pt 4pt; vertical-align: top; }
+  th { background: #e8e8e8; text-align: center; }
+  td.c { text-align: center; }
+  .blank { display: inline-block; min-width: 40pt; border-bottom: 1px solid #000; height: 11pt; }
+  .warn { color: #8a5a00; font-weight: bold; }
+  .formula { font-family: Georgia, serif; margin: 2pt 0 2pt 12pt; }
+  .src { font-size: 8.5pt; color: #333; }
+  @media print {
+    body { margin: 0; padding: 0; max-width: none; }
+    .how, button, .done, .warn { display: none; }
+    .part { border: 0; padding: 0; margin: 0; }
+    .part + .part { break-before: page; }
+    tr { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<div class="how">
+<b>How to use</b> (this box doesn't print)
+<ol>
+<li><b>Chapter 4 (Objective 4):</b> click <b>Copy Table 4.6</b> and paste it as the usability testing results, then the execution summary below it.</li>
+<li><b>Appendix C:</b> click <b>Copy full TCER</b> for the complete records (test plan, environments, every execution record, summary and defects).</li>
+<li>To update it: fill in the results in <code>tcer/tcer-data.json</code>, then run <code>python3 make-tcer.py</code> in the <code>tcer</code> folder. Never type results that are not on the answered task sheets.</li>
+</ol>
+</div>
+
+<button type="button" data-copy="t46">Copy Table 4.6</button><button type="button" data-copy="full">Copy full TCER</button><span class="done" id="done"></span>
+
+<div class="part" id="t46">
+<p><b>Table 4.6</b></p>
+<p><i>Usability Testing Results (Test Case Execution Records)</i></p>
+<table>
+<tr><th style="width:9%">TCER ID</th><th style="width:12%">Tested by</th><th>Test case</th><th style="width:15%">Verdict</th><th style="width:10%">Duration (s)</th><th style="width:10%">Ease (5 to 1)</th></tr>
+<tr><td class=c>TCER-01</td><td>Administrator</td><td>Log in as the Administrator</td><td class=c>Passed</td><td class=c>22.81</td><td class=c>5</td></tr><tr><td class=c>TCER-02</td><td>Administrator</td><td>Add the CAS Seminar at University Hall</td><td class=c>Passed</td><td class=c>60.12</td><td class=c>5</td></tr><tr><td class=c>TCER-03</td><td>Administrator</td><td>Add an overlapping booking at PSB MPH</td><td class=c>Passed</td><td class=c>74.97</td><td class=c>5</td></tr><tr><td class=c>TCER-04</td><td>Administrator</td><td>Move the CAS Seminar to the Friday after (rescheduled)</td><td class=c>Passed</td><td class=c>24.47</td><td class=c>5</td></tr><tr><td class=c>TCER-05</td><td>Administrator</td><td>Mark the CAS Seminar as cancelled</td><td class=c>Passed</td><td class=c>11.14</td><td class=c>5</td></tr><tr><td class=c>TCER-06</td><td>Administrator</td><td>Add the venue PSB Room 305</td><td class=c>Passed</td><td class=c>20.88</td><td class=c>5</td></tr><tr><td class=c>TCER-07</td><td>Administrator</td><td>Create, then deactivate a Staff account</td><td class=c>Passed</td><td class=c>37.27</td><td class=c>5</td></tr><tr><td class=c>TCER-08</td><td>Officer</td><td>Add three tasks to the Inter-College Quiz Bee</td><td class=c>Passed</td><td class=c>150.05</td><td class=c>5</td></tr><tr><td class=c>TCER-09</td><td>Officer</td><td>Upload, then download a PDF</td><td class=c>Passed</td><td class=c>48.67</td><td class=c>5</td></tr><tr><td class=c>TCER-10</td><td>Officer</td><td>Download an event's PDF report</td><td class=c>Passed</td><td class=c>10.12</td><td class=c>5</td></tr><tr><td class=c>TCER-11</td><td>Officer</td><td>Find this month's completed events on Analytics</td><td class=c>Passed</td><td class=c>9.34</td><td class=c>5</td></tr><tr><td class=c>TCER-12</td><td>Officer</td><td>Try to change a task of a completed event</td><td class=c>Passed</td><td class=c>5.71</td><td class=c>5</td></tr><tr><td class=c>TCER-13</td><td>Officer</td><td>Export this year's Schedule to Excel</td><td class=c>Passed</td><td class=c>23.49</td><td class=c>5</td></tr><tr><td class=c>TCER-14</td><td>Staff</td><td>Log in as Anna Reyes</td><td class=c>Passed</td><td class=c>28.78</td><td class=c>5</td></tr><tr><td class=c>TCER-15</td><td>Staff</td><td>Mark own task as Done</td><td class=c>Passed</td><td class=c>8.18</td><td class=c>5</td></tr><tr><td class=c>TCER-16</td><td>Staff</td><td>Find this month's events at University Hall (filters)</td><td class=c>Passed</td><td class=c>24.71</td><td class=c>5</td></tr><tr><td class=c>TCER-17</td><td>Staff</td><td>Change own password</td><td class=c>Passed</td><td class=c>40.26</td><td class=c>5</td></tr>
+</table>
+<p><b>Execution summary</b></p>
+<table>
+<tr><th>Tested by</th><th>Test cases</th><th>Attempted</th><th>Passed</th><th>Passed with assistance</th><th>Failed</th><th>Blocked</th><th>Completion rate</th><th>Completion rate (with assistance)</th><th>Error rate</th><th>Average duration (s)</th><th>Average ease</th></tr>
+<tr><td>Administrator</td><td class=c>7</td><td class=c>7</td><td class=c>7</td><td class=c>0</td><td class=c>0</td><td class=c>0</td><td class=c>100.0%</td><td class=c>100.0%</td><td class=c>0.0%</td><td class=c>36.0</td><td class=c>5.00</td></tr><tr><td>Officer</td><td class=c>6</td><td class=c>6</td><td class=c>6</td><td class=c>0</td><td class=c>0</td><td class=c>0</td><td class=c>100.0%</td><td class=c>100.0%</td><td class=c>0.0%</td><td class=c>41.2</td><td class=c>5.00</td></tr><tr><td>Staff</td><td class=c>4</td><td class=c>4</td><td class=c>4</td><td class=c>0</td><td class=c>0</td><td class=c>0</td><td class=c>100.0%</td><td class=c>100.0%</td><td class=c>0.0%</td><td class=c>25.5</td><td class=c>5.00</td></tr><tr style="font-weight:bold"><td>All test cases</td><td class=c>17</td><td class=c>17</td><td class=c>17</td><td class=c>0</td><td class=c>0</td><td class=c>0</td><td class=c>100.0%</td><td class=c>100.0%</td><td class=c>0.0%</td><td class=c>35.4</td><td class=c>5.00</td></tr>
+</table>
+</div>
+
+<div class="part" id="full">
+<h1>EMO Tracker Test Case Execution Records (TCER)</h1>
+<p class="sub">Usability test with the Events Management Office, November 20, 2026</p>
+
+<h2>1. Test plan</h2>
+<table>
+<tr><td style="width:22%"><b>Test plan</b></td><td>EMO Tracker User Evaluation: Usability Test</td></tr>
+<tr><td><b>Iteration</b></td><td>Capstone 2 user evaluation (after the pilot of October 22 to 24, 2026)</td></tr>
+<tr><td><b>Build</b></td><td>EMO Tracker, version of November 19, 2026 (before the November 24 changes)</td></tr>
+<tr><td><b>Execution date</b></td><td>November 20, 2026</td></tr>
+<tr><td><b>Testers</b></td><td>Three EMO users, one per role: Respondent 1 (Administrator), Respondent 2 (Officer) and Respondent 3 (Staff). No names were recorded.</td></tr>
+<tr><td><b>Test cases</b></td><td>17 test cases written as real tasks: 7 for the Administrator (TC-01 to TC-07), 6 for the Officer (TC-08 to TC-13) and 4 for the Staff (TC-14 to TC-17).</td></tr>
+<tr><td><b>Instrument</b></td><td>Usability test task sheets (Appendix B). For each task, the observer recorded whether it was completed (Yes, With help or No), the duration in seconds, how easy it was (5 Very Easy to 1 Very Difficult) and remarks.</td></tr>
+</table>
+
+<h2>2. Test environments</h2>
+<table><tr><th style="width:10%">ID</th><th>Environment</th></tr><tr><td class=c>TE-1</td><td>MacBook Air (M1), macOS, Safari; EMO Tracker running on the MacBook (localhost) with the practice data, reset before each session. Used by the Administrator and the Officer.</td></tr><tr><td class=c>TE-2</td><td>The Staff respondent's iPhone 14 Pro Max; the temporary online test version of EMO Tracker with a practice account and practice event. Used by the Staff respondent.</td></tr></table>
+
+<h2>3. Test case execution records</h2>
+<table>
+<tr><th style="width:7.5%">TCER ID</th><th style="width:16%">Test case</th><th style="width:9%">Tested by</th><th style="width:4%">Env.</th><th style="width:15%">Expected result</th><th style="width:15%">Actual result</th><th style="width:11%">Verdict</th><th style="width:5%">Duration (s)</th><th style="width:5%">Ease (5 to 1)</th><th style="width:5%">Defect</th><th>Comments</th></tr>
+<tr><td class=c style="white-space:nowrap">TCER-01</td><td><b>TC-01</b> Log in to EMO Tracker as the Administrator.</td><td>Respondent 1 (Administrator)</td><td class=c>TE-1</td><td>Home shows "Hello, EMO Administrator" and the events that need attention.</td><td>As expected.</td><td class=c>Passed</td><td class=c>22.81</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-02</td><td><b>TC-02</b> Add a new event, the CAS Seminar, at University Hall next Friday, 1:00 to 5:00 PM.</td><td>Respondent 1 (Administrator)</td><td class=c>TE-1</td><td>The event is saved and appears on the Schedule in its building's color.</td><td>As expected.</td><td class=c>Passed</td><td class=c>60.12</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-03</td><td><b>TC-03</b> The Alumni Office wants PSB MPH on the same date and time as the Faculty Recognition Night. Add this booking as "Alumni Homecoming Rehearsal."</td><td>Respondent 1 (Administrator)</td><td class=c>TE-1</td><td>The double-booking warning appears, and the event can still be saved.</td><td>As expected.</td><td class=c>Passed</td><td class=c>74.97</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-04</td><td><b>TC-04</b> The CAS Seminar was moved to the Friday after. Change its date.</td><td>Respondent 1 (Administrator)</td><td class=c>TE-1</td><td>The system asks if the event was rescheduled. After the user picks yes, the event shows "Rescheduled from" its old date.</td><td>As expected.</td><td class=c>Passed</td><td class=c>24.47</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-05</td><td><b>TC-05</b> The CAS cancelled the seminar. Mark the CAS Seminar as cancelled.</td><td>Respondent 1 (Administrator)</td><td class=c>TE-1</td><td>The event stays on the Schedule, struck through and marked cancelled.</td><td>As expected.</td><td class=c>Passed</td><td class=c>11.14</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-06</td><td><b>TC-06</b> Add a new venue named "PSB Room 305" under the PSB building.</td><td>Respondent 1 (Administrator)</td><td class=c>TE-1</td><td>The venue appears in the PSB group on the Venues page.</td><td>As expected.</td><td class=c>Passed</td><td class=c>20.88</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-07</td><td><b>TC-07</b> Rosa Santos (rosa.staff@emo.test) joined the EMO. Create her Staff account. Then deactivate it, as if she left.</td><td>Respondent 1 (Administrator)</td><td class=c>TE-1</td><td>The account is added, then shows as Deactivated.</td><td>As expected.</td><td class=c>Passed</td><td class=c>37.27</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-08</td><td><b>TC-08</b> The Inter-College Quiz Bee has no tasks yet. Add three tasks, each with an owner and a due date.</td><td>Respondent 2 (Officer)</td><td class=c>TE-1</td><td>The tasks appear, and the readiness label and its reason update.</td><td>As expected.</td><td class=c>Passed</td><td class=c>150.05</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-09</td><td><b>TC-09</b> Upload "Program flow.pdf" from the Desktop to the Sports Fest Opening Ceremony. Then download it.</td><td>Respondent 2 (Officer)</td><td class=c>TE-1</td><td>The file is listed under Documents and downloads.</td><td>As expected.</td><td class=c>Passed</td><td class=c>48.67</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-10</td><td><b>TC-10</b> Download the PDF report of the Sports Fest Opening Ceremony.</td><td>Respondent 2 (Officer)</td><td class=c>TE-1</td><td>A PDF opens with the event's details, tasks and readiness.</td><td>As expected.</td><td class=c>Passed</td><td class=c>10.12</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-11</td><td><b>TC-11</b> Find out how many events were completed this month.</td><td>Respondent 2 (Officer)</td><td class=c>TE-1</td><td>The Analytics page is set to This month, and the user reads the Completed count.</td><td>As expected.</td><td class=c>Passed</td><td class=c>9.34</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-12</td><td><b>TC-12</b> The University Foundation Day is finished. Try to change the status of one of its tasks.</td><td>Respondent 2 (Officer)</td><td class=c>TE-1</td><td>The tasks are locked, with a note to contact an administrator.</td><td>As expected.</td><td class=c>Passed</td><td class=c>5.71</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-13</td><td><b>TC-13</b> Export this year's Schedule as an Excel file.</td><td>Respondent 2 (Officer)</td><td class=c>TE-1</td><td>An .xlsx file downloads, laid out like the EMO's sheet.</td><td>As expected.</td><td class=c>Passed</td><td class=c>23.49</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-14</td><td><b>TC-14</b> Log in to EMO Tracker as Anna Reyes.</td><td>Respondent 3 (Staff)</td><td class=c>TE-2</td><td>Home shows Anna's open tasks. On a phone, the menu is at the bottom.</td><td>As expected.</td><td class=c>Passed</td><td class=c>28.78</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-15</td><td><b>TC-15</b> Your task "Print ID lanyards" is finished. Mark it as Done.</td><td>Respondent 3 (Staff)</td><td class=c>TE-2</td><td>The status changes to Done, and the event's readiness updates.</td><td>As expected.</td><td class=c>Passed</td><td class=c>8.18</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-16</td><td><b>TC-16</b> Find all the events at University Hall this month.</td><td>Respondent 3 (Staff)</td><td class=c>TE-2</td><td>The Schedule shows only this month's events at University Hall (Month and Venue filters).</td><td>As expected.</td><td class=c>Passed</td><td class=c>24.71</td><td class=c>5</td><td class=c>None</td><td>None</td></tr><tr><td class=c style="white-space:nowrap">TCER-17</td><td><b>TC-17</b> Change your password to emotracker2026.</td><td>Respondent 3 (Staff)</td><td class=c>TE-2</td><td>A success message appears.</td><td>As expected.</td><td class=c>Passed</td><td class=c>40.26</td><td class=c>5</td><td class=c>None</td><td>None</td></tr>
+</table>
+
+<h2>4. Execution summary</h2>
+<table>
+<tr><th>Tested by</th><th>Test cases</th><th>Attempted</th><th>Passed</th><th>Passed with assistance</th><th>Failed</th><th>Blocked</th><th>Completion rate</th><th>Completion rate (with assistance)</th><th>Error rate</th><th>Average duration (s)</th><th>Average ease</th></tr>
+<tr><td>Administrator</td><td class=c>7</td><td class=c>7</td><td class=c>7</td><td class=c>0</td><td class=c>0</td><td class=c>0</td><td class=c>100.0%</td><td class=c>100.0%</td><td class=c>0.0%</td><td class=c>36.0</td><td class=c>5.00</td></tr><tr><td>Officer</td><td class=c>6</td><td class=c>6</td><td class=c>6</td><td class=c>0</td><td class=c>0</td><td class=c>0</td><td class=c>100.0%</td><td class=c>100.0%</td><td class=c>0.0%</td><td class=c>41.2</td><td class=c>5.00</td></tr><tr><td>Staff</td><td class=c>4</td><td class=c>4</td><td class=c>4</td><td class=c>0</td><td class=c>0</td><td class=c>0</td><td class=c>100.0%</td><td class=c>100.0%</td><td class=c>0.0%</td><td class=c>25.5</td><td class=c>5.00</td></tr><tr style="font-weight:bold"><td>All test cases</td><td class=c>17</td><td class=c>17</td><td class=c>17</td><td class=c>0</td><td class=c>0</td><td class=c>0</td><td class=c>100.0%</td><td class=c>100.0%</td><td class=c>0.0%</td><td class=c>35.4</td><td class=c>5.00</td></tr>
+</table>
+<p class="formula">Completion rate = Passed &divide; Attempted &times; 100</p>
+<p class="formula">Completion rate (with assistance) = (Passed + Passed with assistance) &divide; Attempted &times; 100</p>
+<p class="formula">Error rate = (Passed with assistance + Failed + Blocked) &divide; Attempted &times; 100</p>
+<p>Average ease is read on the same five-point scale as the questionnaires (4.21 to 5.00 Very Easy … 1.00 to 1.80 Very Difficult).</p>
+
+<h2>5. Defects found during execution</h2>
+<table><tr><th style="width:8%">Defect</th><th style="width:9%">Found in</th><th>Description</th><th style="width:9%">Severity</th><th style="width:26%">Status</th></tr><tr><td class=c>DEF-01</td><td class=c>TC-02, before the timed test</td><td>In Safari, the Start time and End time boxes of the event form showed gray placeholder digits that looked like a typed time, and showed "Invalid value" when the time was typed. It was found when the Administrator first tried task 2 and was resolved before the timed test, so TCER-02 needed no help.</td><td class=c>Medium</td><td>Fixed on November 24, 2026: the time boxes now accept typed times such as "1:00 PM", "1pm" or "13:00"; retested in Chrome and in Safari's engine.</td></tr></table>
+
+<h2>6. Execution states used</h2>
+<table><tr><th style="width:22%">Verdict</th><th>Meaning</th></tr><tr><td><b>Passed</b></td><td>The actual result matches the expected result: the user completed the task without help (Completed: Yes).</td></tr><tr><td><b>Passed with assistance</b></td><td>The actual result matches the expected result, but only after the observer helped (Completed: With help). Project-defined state.</td></tr><tr><td><b>Failed</b></td><td>The actual result does not match the expected result: the user could not complete the task (Completed: No).</td></tr><tr><td><b>Blocked</b></td><td>The test case could not run because a precondition was not met, for example the system could not be reached.</td></tr><tr><td><b>Not Run</b></td><td>The test case was not run.</td></tr></table>
+<p class="src">Execution states follow IBM Engineering Test Management (IBM, n.d.). "Passed with assistance" is a project-defined state for a task the user completed after the observer helped; IBM Engineering Test Management lets each project customize its execution states.</p>
+</div>
+
+<script>
+document.querySelectorAll('button[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var range = document.createRange();
+    range.selectNodeContents(document.getElementById(btn.getAttribute('data-copy')));
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    sel.removeAllRanges();
+    document.getElementById('done').textContent = ok ? 'Copied. Paste it into Google Docs with Cmd+V.' : 'Could not copy automatically: select the part inside the dashed box, then press Cmd+C.';
+  });
+});
+</script>
+</body>
+</html>

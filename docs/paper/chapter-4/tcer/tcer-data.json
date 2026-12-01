@@ -1,0 +1,267 @@
+{
+ "_note": "Fill 'results' from the answered task sheets only: completed = Yes / With help / No (or Blocked), duration in seconds, ease 1 to 5, actual = what happened (from Remarks), defect = DEF-xx if one was found, comments. Then run: python3 make-tcer.py",
+ "plan": {
+  "name": "EMO Tracker User Evaluation: Usability Test",
+  "iteration": "Capstone 2 user evaluation (after the pilot of October 22 to 24, 2026)",
+  "build": "EMO Tracker, version of November 19, 2026 (before the November 24 changes)",
+  "date": "November 20, 2026",
+  "testers": "Three EMO users, one per role: Respondent 1 (Administrator), Respondent 2 (Officer) and Respondent 3 (Staff). No names were recorded.",
+  "cases": "17 test cases written as real tasks: 7 for the Administrator (TC-01 to TC-07), 6 for the Officer (TC-08 to TC-13) and 4 for the Staff (TC-14 to TC-17).",
+  "instrument": "Usability test task sheets (Appendix B). For each task, the observer recorded whether it was completed (Yes, With help or No), the duration in seconds, how easy it was (5 Very Easy to 1 Very Difficult) and remarks."
+ },
+ "environments": {
+  "TE-1": "MacBook Air (M1), macOS, Safari; EMO Tracker running on the MacBook (localhost) with the practice data, reset before each session. Used by the Administrator and the Officer.",
+  "TE-2": "The Staff respondent's iPhone 14 Pro Max; the temporary online test version of EMO Tracker with a practice account and practice event. Used by the Staff respondent."
+ },
+ "environment_by_role": {
+  "Administrator": "TE-1",
+  "Officer": "TE-1",
+  "Staff": "TE-2"
+ },
+ "testers": {
+  "Administrator": "Respondent 1 (Administrator)",
+  "Officer": "Respondent 2 (Officer)",
+  "Staff": "Respondent 3 (Staff)"
+ },
+ "tests": [
+  {
+   "n": 1,
+   "role": "Administrator",
+   "task": "Log in to EMO Tracker as the Administrator.",
+   "expected": "Home shows \"Hello, EMO Administrator\" and the events that need attention.",
+   "short": "Log in as the Administrator"
+  },
+  {
+   "n": 2,
+   "role": "Administrator",
+   "task": "Add a new event, the CAS Seminar, at University Hall next Friday, 1:00 to 5:00 PM.",
+   "expected": "The event is saved and appears on the Schedule in its building's color.",
+   "short": "Add the CAS Seminar at University Hall"
+  },
+  {
+   "n": 3,
+   "role": "Administrator",
+   "task": "The Alumni Office wants PSB MPH on the same date and time as the Faculty Recognition Night. Add this booking as \"Alumni Homecoming Rehearsal.\"",
+   "expected": "The double-booking warning appears, and the event can still be saved.",
+   "short": "Add an overlapping booking at PSB MPH"
+  },
+  {
+   "n": 4,
+   "role": "Administrator",
+   "task": "The CAS Seminar was moved to the Friday after. Change its date.",
+   "expected": "The system asks if the event was rescheduled. After the user picks yes, the event shows \"Rescheduled from\" its old date.",
+   "short": "Move the CAS Seminar to the Friday after (rescheduled)"
+  },
+  {
+   "n": 5,
+   "role": "Administrator",
+   "task": "The CAS cancelled the seminar. Mark the CAS Seminar as cancelled.",
+   "expected": "The event stays on the Schedule, struck through and marked cancelled.",
+   "short": "Mark the CAS Seminar as cancelled"
+  },
+  {
+   "n": 6,
+   "role": "Administrator",
+   "task": "Add a new venue named \"PSB Room 305\" under the PSB building.",
+   "expected": "The venue appears in the PSB group on the Venues page.",
+   "short": "Add the venue PSB Room 305"
+  },
+  {
+   "n": 7,
+   "role": "Administrator",
+   "task": "Rosa Santos (rosa.staff@emo.test) joined the EMO. Create her Staff account. Then deactivate it, as if she left.",
+   "expected": "The account is added, then shows as Deactivated.",
+   "short": "Create, then deactivate a Staff account"
+  },
+  {
+   "n": 8,
+   "role": "Officer",
+   "task": "The Inter-College Quiz Bee has no tasks yet. Add three tasks, each with an owner and a due date.",
+   "expected": "The tasks appear, and the readiness label and its reason update.",
+   "short": "Add three tasks to the Inter-College Quiz Bee"
+  },
+  {
+   "n": 9,
+   "role": "Officer",
+   "task": "Upload \"Program flow.pdf\" from the Desktop to the Sports Fest Opening Ceremony. Then download it.",
+   "expected": "The file is listed under Documents and downloads.",
+   "short": "Upload, then download a PDF"
+  },
+  {
+   "n": 10,
+   "role": "Officer",
+   "task": "Download the PDF report of the Sports Fest Opening Ceremony.",
+   "expected": "A PDF opens with the event's details, tasks and readiness.",
+   "short": "Download an event's PDF report"
+  },
+  {
+   "n": 11,
+   "role": "Officer",
+   "task": "Find out how many events were completed this month.",
+   "expected": "The Analytics page is set to This month, and the user reads the Completed count.",
+   "short": "Find this month's completed events on Analytics"
+  },
+  {
+   "n": 12,
+   "role": "Officer",
+   "task": "The University Foundation Day is finished. Try to change the status of one of its tasks.",
+   "expected": "The tasks are locked, with a note to contact an administrator.",
+   "short": "Try to change a task of a completed event"
+  },
+  {
+   "n": 13,
+   "role": "Officer",
+   "task": "Export this year's Schedule as an Excel file.",
+   "expected": "An .xlsx file downloads, laid out like the EMO's sheet.",
+   "short": "Export this year's Schedule to Excel"
+  },
+  {
+   "n": 14,
+   "role": "Staff",
+   "task": "Log in to EMO Tracker as Anna Reyes.",
+   "expected": "Home shows Anna's open tasks. On a phone, the menu is at the bottom.",
+   "short": "Log in as Anna Reyes"
+  },
+  {
+   "n": 15,
+   "role": "Staff",
+   "task": "Your task \"Print ID lanyards\" is finished. Mark it as Done.",
+   "expected": "The status changes to Done, and the event's readiness updates.",
+   "short": "Mark own task as Done"
+  },
+  {
+   "n": 16,
+   "role": "Staff",
+   "task": "Find all the events at University Hall this month.",
+   "expected": "The Schedule shows only this month's events at University Hall (Month and Venue filters).",
+   "short": "Find this month's events at University Hall (filters)"
+  },
+  {
+   "n": 17,
+   "role": "Staff",
+   "task": "Change your password to emotracker2026.",
+   "expected": "A success message appears.",
+   "short": "Change own password"
+  }
+ ],
+ "results": {
+  "1": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "22.81",
+   "ease": 5
+  },
+  "2": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "60.12",
+   "ease": 5
+  },
+  "3": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "74.97",
+   "ease": 5
+  },
+  "4": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "24.47",
+   "ease": 5
+  },
+  "5": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "11.14",
+   "ease": 5
+  },
+  "6": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "20.88",
+   "ease": 5
+  },
+  "7": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "37.27",
+   "ease": 5
+  },
+  "8": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "150.05",
+   "ease": 5
+  },
+  "9": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "48.67",
+   "ease": 5
+  },
+  "10": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "10.12",
+   "ease": 5
+  },
+  "11": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "9.34",
+   "ease": 5
+  },
+  "12": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "5.71",
+   "ease": 5
+  },
+  "13": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "23.49",
+   "ease": 5
+  },
+  "14": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "28.78",
+   "ease": 5
+  },
+  "15": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "8.18",
+   "ease": 5
+  },
+  "16": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "24.71",
+   "ease": 5
+  },
+  "17": {
+   "completed": "Yes",
+   "actual": "As expected.",
+   "duration": "40.26",
+   "ease": 5
+  }
+ },
+ "defects": [
+  {
+   "id": "DEF-01",
+   "found_in": "TC-02, before the timed test",
+   "description": "In Safari, the Start time and End time boxes of the event form showed gray placeholder digits that looked like a typed time, and showed \"Invalid value\" when the time was typed. It was found when the Administrator first tried task 2 and was resolved before the timed test, so TCER-02 needed no help.",
+   "severity": "Medium",
+   "status": "Fixed on November 24, 2026: the time boxes now accept typed times such as \"1:00 PM\", \"1pm\" or \"13:00\"; retested in Chrome and in Safari's engine."
+  }
+ ],
+ "states": {
+  "Passed": "The actual result matches the expected result: the user completed the task without help (Completed: Yes).",
+  "Passed with assistance": "The actual result matches the expected result, but only after the observer helped (Completed: With help). Project-defined state.",
+  "Failed": "The actual result does not match the expected result: the user could not complete the task (Completed: No).",
+  "Blocked": "The test case could not run because a precondition was not met, for example the system could not be reached.",
+  "Not Run": "The test case was not run."
+ }
+}

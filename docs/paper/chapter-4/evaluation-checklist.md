@@ -1,6 +1,6 @@
 # Evaluation Checklist: Usability Test, SUS and ISO/IEC 25010
 
-**Status (December 1, 2026): the evaluation is done.** The EMO answered all three forms on **November 20, 2026**: three users, one per role. The Administrator and Officer used the MacBook (localhost, demo data), and the Staff member used a phone with the online version and a practice account. Afterwards (November 24), the online practice data was removed and the MacBook was switched back to the EMO's real data. `evaluation-scoring.xlsx` is set up for exactly these three respondents. **Next:** type the answers in (Section 4).
+**Status (December 1, 2026): the evaluation is done.** The EMO answered all three forms on **November 20, 2026**: three users, one per role. The Administrator and Officer used the MacBook (localhost, demo data), and the Staff member used a phone with the online version and a practice account. Afterwards (November 24), the online practice data was removed and the MacBook was switched back to the EMO's real data. `evaluation-scoring.xlsx` has all three respondents' answers (typed in by the group, checked December 1), and `tcer.html` shows the usability results. **Next:** write Objective 4's results from them.
 
 These files are the latest versions. If anyone changes a form's wording, change both the HTML file and the `_FINAL` PDF, and make the same change in `evaluation-scoring.xlsx` (task names, ISO statements, and the SUS formula if the SUS changes).
 
@@ -57,7 +57,7 @@ The Administrator and Officer sessions use the **demo data**, never the EMO's re
 ## 4. After the visit
 
 - [x] **Online cleanup:** the practice event "Freshmen Orientation 2026" was deleted from the online version and `anna.staff@emo.test` deactivated again. Done November 24.
-- [ ] Type the answers into `evaluation-scoring.xlsx`: the Usability test, SUS, ISO ratings, Respondents and Comments tabs. It has exactly three respondents (1 = Administrator, 2 = Officer, 3 = Staff); if the forms are numbered differently, change the numbers to match. Check every number against the paper forms.
+- [x] Type the answers into `evaluation-scoring.xlsx`: the Usability test, SUS, ISO ratings, Respondents and Comments tabs. It has exactly three respondents (1 = Administrator, 2 = Officer, 3 = Staff); if the forms are numbered differently, change the numbers to match. Check every number against the paper forms.
 - [ ] **Chapter 3:** write the evaluation method section (the notes on pp. 67 to 70). Every fact and date is in guide Section 6; the notes in the paper have three wrong facts, so don't write from them.
 - [ ] **Chapter 4, Objective 4:** Table 4.6 (usability test), Table 4.7 and Figure 4.27 (ISO/IEC 25010), Table 4.8 (SUS), the comments, the problems found (facts in guide Section 5.4), the limits, and "Overall, Objective 4 was met" only if the results support it. Order and layouts: guide Section 5.4.
 - [x] **Figures 3.1 and G.2 and p. 41:** redrawn with the pilot, the evaluation (November 20) and the defense (the week of December 7), and replaced in the paper. Done December 1.
