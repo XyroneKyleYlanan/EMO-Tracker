@@ -296,19 +296,19 @@ Compare EMO Tracker with the tools the EMO could otherwise use. **Check every cl
 
 | Layer | Technology | Version | Purpose |
 |---|---|---|---|
-| Frontend | React | 19.2 | Component-based user interface (single-page application) |
+| Frontend | React | 19.3 | Component-based user interface (single-page application) |
 | Frontend | React Router | 7.18 | Pages and role-based routes in the browser |
-| Frontend | Vite | 8.3 | Development server and build tool; forwards API requests to Laravel |
+| Frontend | Vite | 8.4 | Development server and build tool; forwards API requests to Laravel |
 | Frontend | Tailwind CSS | 4.3 | Responsive styling with utility classes |
-| Frontend | axios | 1.20 | API requests (adds the login token to each request) |
+| Frontend | axios | 1.21 | API requests (adds the login token to each request) |
 | Frontend | FullCalendar | 6.1 | Monthly calendar view (a UI library, not a service) |
-| Frontend | Recharts | 3.8 | Readiness donut chart (a UI library, not a service) |
+| Frontend | Recharts | 3.11 | Readiness donut chart (a UI library, not a service) |
 | Frontend | San Francisco / Inter (fonts) | Inter 5.3 | Apple devices use their own San Francisco font; Windows and Android use Inter, its closest free match, bundled with the app so it works without internet (Apple's license keeps San Francisco on Apple devices) |
-| Backend | Laravel | 13.34 | REST API: routing, validation, database access, security |
+| Backend | Laravel | 13.44 | REST API: routing, validation, database access, security |
 | Backend | PHP | 8.3 | Language Laravel 13 requires |
-| Backend | Laravel Sanctum | 4.3 | Token-based login for the API |
+| Backend | Laravel Sanctum | 4.5 | Token-based login for the API |
 | Backend | barryvdh/laravel-dompdf | 3.1 | Makes PDF reports on the server (a package, not a service) |
-| Backend | PhpSpreadsheet | 5.10 | Reads the EMO's .xlsx sheet (import) and writes the Excel export |
+| Backend | PhpSpreadsheet | 5.12 | Reads the EMO's .xlsx sheet (import) and writes the Excel export |
 | Database | MySQL | 8.4 | Relational database |
 | Local server | Laragon (Windows) or Homebrew (macOS) | — | Provides PHP and MySQL on the server laptop |
 

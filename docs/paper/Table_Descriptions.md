@@ -19,8 +19,8 @@ Descriptions of the tables and listings for the EMO Tracker Capstone 2 paper, or
 
 The compatibility table lists the 26 technologies EMO Tracker needs, with the version the project used, whether each is software or hardware, and its role in the system.
 
-- **Backend software:** Laravel 13.34 on PHP 8.3 or newer, Laravel Sanctum 4.3 for token-based login, dompdf 3.1 for PDF reports, PhpSpreadsheet 5.10 for the spreadsheet import and the Excel export, and MySQL 8.4 as the database.
-- **Frontend software:** React 19.2, React Router 7.18, Vite 8.3, Tailwind CSS 4.3, axios 1.20, FullCalendar 6.1 and Recharts 3.8. FullCalendar and Recharts are user-interface libraries that run inside the system, not outside services.
+- **Backend software:** Laravel 13.44 on PHP 8.3 or newer, Laravel Sanctum 4.5 for token-based login, dompdf 3.1 for PDF reports, PhpSpreadsheet 5.12 for the spreadsheet import and the Excel export, and MySQL 8.4 as the database.
+- **Frontend software:** React 19.3, React Router 7.18, Vite 8.4, Tailwind CSS 4.3, axios 1.21, FullCalendar 6.1 and Recharts 3.11. FullCalendar and Recharts are user-interface libraries that run inside the system, not outside services.
 - **Fonts:** Apple devices use their own San Francisco font, and other devices use Inter 5.3, its closest free match, bundled with the system so that it works without internet.
 - **Tools and platforms:** Composer, Node.js 20 and npm; Laragon on the EMO's Windows 10 or 11 laptop; Homebrew on the Mac used for development and the defense; and a web browser (tested in Google Chrome).
 - **Hardware:**
