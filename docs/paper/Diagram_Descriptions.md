@@ -27,7 +27,7 @@ EMO Tracker was developed with the Prototyping Model, an iterative software deve
    - the Schedule, the venue list, the spreadsheet import and the backups
    - event statuses, event types and the double-booking warning
    - the audit fixes and UI polish
-6. **Implementation and maintenance:** once the system meets the EMO's needs, it is installed on the EMO's laptop, piloted by the office and evaluated (October 2026), then presented at the Capstone 2 defense (November 2026).
+6. **Implementation and maintenance:** once the system meets the EMO's needs, it is installed on the EMO's laptop (October 20, 2026), tried by the office through a temporary online test version during the pilot (October 21 to 24), evaluated by three EMO users (November 20), then presented at the Capstone 2 defense (December 2026). Step 5 also lists the refinements made after the pilot and the evaluation: the Schedule filters, typed times and a show-password eye.
 
 The model suited the project because the EMO's needs became clear only as its members saw working versions; for example, the Schedule page and the venue list came from the October consultations.
 
@@ -480,17 +480,17 @@ Four phone screens, because Staff often update their tasks from a phone:
 
 **File:** [diagrams/gantt-chart.png](diagrams/gantt-chart.png) (source: [diagrams/src/gantt-chart.mmd](diagrams/src/gantt-chart.mmd))
 
-The Gantt chart shows the whole capstone project, from the title proposal in February 2026 to the evaluation in November 2026. It keeps every row of the Capstone 1 chart, with the same names, dates and phases, and adds the Capstone 2 activities to the same phases, plus an Implementation and Evaluation phase: the system is installed at the EMO office and tested by its staff before the Capstone 2 defense. The empty stretch from June to August is the break between Capstone 1 and Capstone 2.
+The Gantt chart shows the whole capstone project, from the title proposal in February 2026 to the Capstone 2 defense and final checking in December 2026. It keeps every row of the Capstone 1 chart, with the same names, dates and phases, and adds the Capstone 2 activities to the same phases, plus an Implementation and Evaluation phase: the system is installed at the EMO office and tested by its staff before the Capstone 2 defense. The empty stretch from June to August is the break between Capstone 1 and Capstone 2.
 
-| Phase | Capstone 1 (February to June 2026) | Capstone 2 (September to November 2026) |
+| Phase | Capstone 1 (February to June 2026) | Capstone 2 (September to December 2026) |
 |---|---|---|
 | Planning and Analysis | Project planning and title proposal (February 16 to March 2); requirements gathering and analysis (March 2 to 16) | Capstone 2 planning and system review (September 1 to 28); requirements gathering with the EMO (September 28 to October 7) |
 | System Design | Database and UI/UX design (March 16 to April 6) | Database and UI/UX design updates for the Schedule, venues and statuses (October 1 to 8) |
-| Development | Initial system development (April 6 to May 11); pre-oral defense preparation (May 11 to 14) | Security hardening and automated testing (September 28 to October 2); prototype refinement for the Schedule and venues (October 2 to 6), then for statuses and overlaps (October 6 to 8); pre-defense audit and UI polish (October 7 to 12); final defense preparation (October 26 to November 5) |
-| Defense and Revision | Pre-oral defense (May 14, a milestone); revisions based on the panel's feedback (May 14 to 28) | Capstone 2 final defense (first week of November, a milestone); revisions based on the panel's feedback (November 5 to 19) |
-| Documentation and Finalization | Documentation and manuscript writing (March 16 to May 30); final checking by the panel (May 28 to June 4) | Documentation and manuscript writing (October 7 to November 5); final checking by the panel (November 19 to 26) |
-| Implementation and Evaluation | — | Installation at the EMO office (October 13 to 15); pilot testing by the EMO (October 15 to 27); user evaluation by survey (October 27 to 31), so the results are ready before the defense |
+| Development | Initial system development (April 6 to May 11); pre-oral defense preparation (May 11 to 14) | Security hardening and automated testing (September 28 to October 2); prototype refinement for the Schedule and venues (October 2 to 6), then for statuses and overlaps (October 6 to 8); pre-defense audit and UI polish (October 7 to 12); refinements from the EMO's feedback (November 14 to 25); final defense preparation (November 25 to December 7) |
+| Defense and Revision | Pre-oral defense (May 14, a milestone); revisions based on the panel's feedback (May 14 to 28) | Capstone 2 final defense (the week of December 7, a milestone); revisions based on the panel's feedback (December 7 to 21) |
+| Documentation and Finalization | Documentation and manuscript writing (March 16 to May 30); final checking by the panel (May 28 to June 4) | Documentation and manuscript writing (October 7 to December 7); final checking by the panel (December 21 to 28) |
+| Implementation and Evaluation | — | Installation at the EMO office (October 20); the temporary online test version (October 21), because some office computers were on a different network; pilot testing by the EMO (October 22 to 24); user evaluation with the usability test, SUS and ISO/IEC 25010 (November 20) |
 
-Bars are activities and the diamonds are the two defenses. Gray bars are finished, light blue bars are in progress (as of October 10, 2026), and purple bars are planned; rows marked "(C2)" are the Capstone 2 round of an activity that also appears in Capstone 1. In Capstone 2, development overlaps with requirements and design because the system was built with the Prototyping Model: each consultation with the EMO led directly to a new round of refinement.
+Bars are activities and the diamonds are the two defenses. Gray bars are finished, light blue bars are in progress (as of December 1, 2026), and purple bars are planned; rows marked "(C2)" are the Capstone 2 round of an activity that also appears in Capstone 1. In Capstone 2, development overlaps with requirements and design because the system was built with the Prototyping Model: each consultation with the EMO led directly to a new round of refinement.
 
-The chart is wide because it covers ten months; it reads best on a landscape page, or across the full width of a portrait page.
+The chart is wide because it covers eleven months; it reads best on a landscape page, or across the full width of a portrait page.

@@ -41,7 +41,7 @@ Each note became about one sentence, in the writer's own words. Do the same with
 - Phases: requirements gathering and analysis → quick design → build prototype → evaluation → refine (if not yet meeting needs) or implementation and maintenance (if it does)
 - Capstone 1: title and requirements Feb–Mar 2026; database and UI/UX design Mar–Apr; first prototype Apr–May; evaluated at the pre-oral defense (May 2026)
 - Capstone 2: EMO consultations (Oct 2 and Oct 6, 2026) and their 2026 schedule sheet led to new rounds: Schedule page, venues, spreadsheet import, backups, event statuses, double-booking warning; pre-defense audit Oct 7
-- Next: installation and pilot at the EMO (Oct 2026), then the Capstone 2 defense (Nov 2026)
+- Then: installation at the EMO (Oct 20), online test version and pilot (Oct 21–24), user evaluation (Nov 20), Capstone 2 defense (week of Dec 7, 2026)
 - Why this model: the EMO's needs became clearer as they saw working versions
 
 ### Figure 3.2 - Entity Relationship Diagram
@@ -170,8 +170,8 @@ Each note became about one sentence, in the writer's own words. Do the same with
 - The EMO's structure (confirmed by the EMO, December 1, 2026): Director at the top → Ministrong Tagasubaybay below → 2 Staff and 3 Sound Operators (7 people). The 4 system users (Director, Ministrong Tagasubaybay, 2 Staff) are shaded; the Sound Operators don't use the system
 
 ### Figure G.2 - Gantt Chart
-- The whole project, Feb–Nov 2026: Capstone 1 rows kept, Capstone 2 added in the same phases, plus implementation and evaluation
-- Key dates: pre-oral defense May 14; installation, pilot and survey at the EMO Oct 13–31; final defense in the first week of November
+- The whole project, Feb–Dec 2026: Capstone 1 rows kept, Capstone 2 added in the same phases, plus implementation and evaluation
+- Key dates: pre-oral defense May 14; installation at the EMO Oct 20; online test version Oct 21; pilot Oct 22–24; user evaluation Nov 20; final defense the week of Dec 7
 - Colors: gray = done, light blue = in progress, purple = planned; diamonds = the two defenses
 
 ---
