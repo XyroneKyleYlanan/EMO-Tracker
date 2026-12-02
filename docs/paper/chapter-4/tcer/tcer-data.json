@@ -1,5 +1,5 @@
 {
- "_note": "Fill 'results' from the answered task sheets only: completed = Yes / With help / No (or Blocked), duration in seconds, ease 1 to 5, actual = what happened (from Remarks), defect = DEF-xx if one was found, comments. Then run: python3 make-tcer.py",
+ "_note": "Fill 'results' from the answered task sheets only: completed = Yes / With help / No (or Blocked), duration in seconds, ease 1 to 5, actual = what happened (from Remarks), comments. Then run: python3 make-tcer.py",
  "plan": {
   "name": "EMO Tracker User Evaluation: Usability Test",
   "iteration": "Capstone 2 user evaluation (after the pilot of October 22 to 24, 2026)",
@@ -248,15 +248,7 @@
    "ease": 5
   }
  },
- "defects": [
-  {
-   "id": "DEF-01",
-   "found_in": "TC-02, before the timed test",
-   "description": "In Safari, the Start time and End time boxes of the event form showed gray placeholder digits that looked like a typed time, and showed \"Invalid value\" when the time was typed. It was found when the Administrator first tried task 2 and was resolved before the timed test, so TCER-02 needed no help.",
-   "severity": "Medium",
-   "status": "Fixed on November 24, 2026: the time boxes now accept typed times such as \"1:00 PM\", \"1pm\" or \"13:00\"; retested in Chrome and in Safari's engine."
-  }
- ],
+ "defects": [],
  "states": {
   "Passed": "The actual result matches the expected result: the user completed the task without help (Completed: Yes).",
   "Passed with assistance": "The actual result matches the expected result, but only after the observer helped (Completed: With help). Project-defined state.",

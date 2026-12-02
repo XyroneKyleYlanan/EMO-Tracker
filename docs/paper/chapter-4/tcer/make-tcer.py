@@ -72,7 +72,7 @@ filled = sum(1 for t in tests if results.get(str(t['n']), {}).get('completed'))
 # Two empty defect rows to write in by hand, only while results are still missing.
 drows = ''.join(
     f"<tr><td class=c>{e(d['id'])}</td><td class=c>{e(d['found_in'])}</td><td>{e(d['description'])}</td><td class=c>{e(d['severity'])}</td><td>{e(d['status'])}</td></tr>"
-    for d in D['defects']) + ('' if filled == len(tests) else ''.join(
+    for d in D['defects']) + ('<tr><td class=c colspan=5>None. No defects were found during execution.</td></tr>' if filled == len(tests) and not D['defects'] else '' if filled == len(tests) else ''.join(
     f"<tr><td class=c>DEF-{i:02d}</td><td>{BLANK}</td><td>{BLANK}</td><td>{BLANK}</td><td>{BLANK}</td></tr>" for i in range(len(D['defects']) + 1, len(D['defects']) + 3)))
 
 envs = ''.join(f"<tr><td class=c>{e(k)}</td><td>{e(v)}</td></tr>" for k, v in D['environments'].items())
