@@ -59,10 +59,10 @@ The Administrator and Officer sessions use the **demo data**, never the EMO's re
 - [x] **Online cleanup:** the practice event "Freshmen Orientation 2026" was deleted from the online version and `anna.staff@emo.test` deactivated again. Done November 24.
 - [x] Type the answers into `evaluation-scoring.xlsx`: the Usability test, SUS, ISO ratings, Respondents and Comments tabs. It has exactly three respondents (1 = Administrator, 2 = Officer, 3 = Staff); if the forms are numbered differently, change the numbers to match. Check every number against the paper forms.
 - [ ] **Chapter 3:** write the evaluation method section (the notes on pp. 67 to 70). Every fact and date is in guide Section 6; the notes in the paper have three wrong facts, so don't write from them.
-- [ ] **Chapter 4, Objective 4:** Table 4.6 (usability test), Table 4.7 and Figure 4.27 (ISO/IEC 25010), Table 4.8 (SUS), the comments, the improvements after the evaluation, the limits, and "Overall, Objective 4 was met" only if the results support it. Order and layouts: guide Section 5.4.
+- [ ] **Chapter 4, Objective 4:** Table 4.6 (usability test, from `tcer.html`; the professor approved the group's own TCER on December 2), Table 4.7 and Figure 4.27 (ISO/IEC 25010), Table 4.8 (SUS), the comments, the improvements after the evaluation, the limits, and "Overall, Objective 4 was met" only if the results support it. Order and layouts: guide Section 5.4.
 - [x] **Figures 3.1 and G.2 and p. 41:** redrawn with the pilot, the evaluation (November 20) and the defense (the week of December 7), and replaced in the paper. Done December 1.
 - [ ] **Appendix B:** add the three blank forms (each HTML file has a Copy button). Add their names under Appendix B in the table of contents.
-- [ ] **Appendix C:** the answered forms or their summary, with no names.
+- [ ] **Appendix C:** the answered forms or their summary, with no names, and the full TCER (`tcer.html`, Copy full TCER, or the pages of `TCER_EMO_Tracker.pdf`).
 - [ ] **Chapter 5:** summary, conclusions and recommendations (guide Section 7).
 - [ ] **Last:** table of contents, List of Figures, List of Tables, and the title page date.
 
