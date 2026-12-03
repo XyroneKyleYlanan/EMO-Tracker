@@ -40,7 +40,7 @@ for t in tests:
         f"<td class=c>{cell(r.get('duration'))}</td><td class=c>{cell(r.get('ease'))}</td>"
         f"<td class=c>{cell(r.get('defect')) if not v or r.get('defect') else 'None'}</td><td>{cell(r.get('comments')) if not v or r.get('comments') else 'None'}</td></tr>")
     summary_rows.append(
-        f"<tr><td class=c>{rid}</td><td>{e(t['role'])}</td><td>{e(t['short'])}</td><td class=c>{e(v) if v else BLANK}</td>"
+        f"<tr><td class=c style=\"white-space:nowrap\">{rid}</td><td>{e(t['role'])}</td><td>{e(t['short'])}</td><td class=c>{e(v) if v else BLANK}</td>"
         f"<td class=c>{cell(r.get('duration'))}</td><td class=c>{cell(r.get('ease'))}</td></tr>")
 
 # Execution summary (computed only from results that are filled in)
@@ -60,13 +60,17 @@ def stats(subset):
         'completion': pct(passed), 'completion_help': pct(passed + helped), 'error': pct(helped + failed + blocked),
         'avg_dur': f'{sum(durs) / len(durs):.1f}' if durs else BLANK, 'avg_ease': f'{sum(eases) / len(eases):.2f}' if eases else BLANK,
     }
-srows = ''
+srows, srows_short = '', ''
 for label, subset in [(r, [t for t in tests if t['role'] == r]) for r in roles] + [('All test cases', tests)]:
     s = stats(subset)
     b = ' style="font-weight:bold"' if label == 'All test cases' else ''
     srows += (f"<tr{b}><td>{label}</td><td class=c>{s['n']}</td><td class=c>{s['attempted']}</td><td class=c>{s['passed']}</td><td class=c>{s['helped']}</td>"
               f"<td class=c>{s['failed']}</td><td class=c>{s['blocked']}</td><td class=c>{s['completion']}</td><td class=c>{s['completion_help']}</td>"
               f"<td class=c>{s['error']}</td><td class=c>{s['avg_dur']}</td><td class=c>{s['avg_ease']}</td></tr>")
+    # Narrower summary for the paper's Table 4.6 (fits a portrait page); the full TCER keeps every column.
+    srows_short += (f"<tr{b}><td>{label}</td><td class=c>{s['n']}</td><td class=c>{s['passed']}</td><td class=c>{s['helped']}</td>"
+                    f"<td class=c>{s['failed']}</td><td class=c>{s['blocked']}</td><td class=c>{s['completion']}</td>"
+                    f"<td class=c>{s['avg_dur']}</td><td class=c>{s['avg_ease']}</td></tr>")
 
 filled = sum(1 for t in tests if results.get(str(t['n']), {}).get('completed'))
 # Two empty defect rows to write in by hand, only while results are still missing.
@@ -128,17 +132,16 @@ page = f'''<!DOCTYPE html>
 <button type="button" data-copy="t46">Copy Table 4.6</button><button type="button" data-copy="full">Copy full TCER</button><span class="done" id="done"></span>
 
 <div class="part" id="t46">
-<p><b>Table 4.6</b></p>
-<p><i>Usability Testing Results (Test Case Execution Records)</i></p>
 <table>
-<tr><th style="width:9%">TCER ID</th><th style="width:12%">Tested by</th><th>Test case</th><th style="width:15%">Verdict</th><th style="width:10%">Duration (s)</th><th style="width:10%">Ease (5 to 1)</th></tr>
+<tr><th style="width:12%">TCER ID</th><th style="width:15%">Tested by</th><th>Test case</th><th style="width:15%">Verdict</th><th style="width:10%">Duration (s)</th><th style="width:10%">Ease (5 to 1)</th></tr>
 {''.join(summary_rows)}
 </table>
 <p><b>Execution summary</b></p>
 <table>
-<tr><th>Tested by</th><th>Test cases</th><th>Attempted</th><th>Passed</th><th>Passed with assistance</th><th>Failed</th><th>Blocked</th><th>Completion rate</th><th>Completion rate (with assistance)</th><th>Error rate</th><th>Average duration (s)</th><th>Average ease</th></tr>
-{srows}
+<tr><th>Tested by</th><th>Test cases</th><th>Passed</th><th>Passed with assistance</th><th>Failed</th><th>Blocked</th><th>Completion rate</th><th>Average duration (s)</th><th>Average ease</th></tr>
+{srows_short}
 </table>
+<p><i>Note.</i> n = 3, one respondent per role. Verdicts follow the execution states of IBM Engineering Test Management (IBM, n.d.). Ease was rated from 5 (Very Easy) to 1 (Very Difficult). The full records are in Appendix C.</p>
 </div>
 
 <div class="part" id="full">
