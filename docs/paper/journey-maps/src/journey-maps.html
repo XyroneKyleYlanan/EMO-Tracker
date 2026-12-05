@@ -54,15 +54,15 @@ const MAPS = [
    ],
    [
     "Basis",
-    "The analysis of the EMO's 2026 schedule sheet and the problems found in Capstone 1. Feelings are inferred. Items marked * are to be confirmed with the EMO."
+    "The analysis of the EMO's 2026 schedule sheet, the interview and observation at the EMO, and the problems found in Capstone 1. Feelings are inferred."
    ]
   ],
   "lastLane": "How EMO Tracker addresses it",
   "stages": [
    [
     "Receive a request",
-    "A department asks to book a venue or hold an event*",
-    "To be confirmed*",
+    "A department asks to book a venue or hold an event",
+    "Walk-in at the EMO office, or a message to an EMO member they know",
     "Is the venue free that day?",
     3,
     "Neutral",
@@ -101,8 +101,8 @@ const MAPS = [
    ],
    [
     "Divide the work",
-    "Assign the preparation work among members*",
-    "To be confirmed*",
+    "Assign the preparation work among members",
+    "Shared Google Sheet",
     "Who is doing what?",
     2,
     "Scattered",
@@ -111,8 +111,8 @@ const MAPS = [
    ],
    [
     "Track readiness",
-    "Judge whether each event is ready*",
-    "To be confirmed*",
+    "Judge whether each event is ready",
+    "Shared Google Sheet",
     "Are we ready for this weekend?",
     1,
     "Anxious",
@@ -122,7 +122,7 @@ const MAPS = [
    [
     "Report",
     "Put together post-event reports and counts by hand",
-    "To be confirmed*",
+    "Shared Google Sheet",
     "Compiling this again by hand.",
     2,
     "Burdened",
@@ -150,7 +150,7 @@ const MAPS = [
    ],
    [
     "Basis",
-    "The system as built. Thoughts and feelings are the expected experience, to be confirmed with EMO users during the pilot."
+    "The system as built. Thoughts and feelings are the expected experience."
    ]
   ],
   "lastLane": "Opportunities (possible future work)",
@@ -256,7 +256,7 @@ const MAPS = [
    ],
    [
     "Basis",
-    "The system as built. Thoughts and feelings are the expected experience, to be confirmed with EMO users during the pilot."
+    "The system as built. Thoughts and feelings are the expected experience."
    ]
   ],
   "lastLane": "Opportunities (possible future work)",
@@ -362,7 +362,7 @@ const MAPS = [
    ],
    [
     "Basis",
-    "The system as built. Thoughts and feelings are the expected experience, to be confirmed with EMO users during the pilot."
+    "The system as built. Thoughts and feelings are the expected experience."
    ]
   ],
   "lastLane": "Opportunities (possible future work)",
@@ -462,7 +462,7 @@ for (const m of MAPS) {
   lane('Pain points', 6, 'pain')
   lane(esc(m.lastLane), 7, 'opp')
   html += '</div>'
-  if (m.id.startsWith('1-')) html += '<div class="note">* To be confirmed with the EMO. Feelings are inferred from the documented problems.</div>'
+  if (m.id.startsWith('1-')) html += '<div class="note">Feelings are inferred from the documented problems.</div>'
   else html += '<div class="note">Feelings show the expected experience on a scale from very negative (bottom) to very positive (top).</div>'
   html += '</section>'
   document.body.insertAdjacentHTML('beforeend', html)

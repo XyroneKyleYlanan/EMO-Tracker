@@ -371,7 +371,7 @@ Each journey map follows one kind of user across the stages of their work. Every
 - **One column per stage,** with rows for the user's actions, the touchpoint they use, a representative thought, their feeling, the pain point, and an opportunity.
 - **A feelings curve** running across the stages, from very negative (bottom) to very positive (top).
 
-The first map shows the EMO's current process (As-Is). The other three show each role's journey with EMO Tracker (To-Be). Their thoughts and feelings are the expected experience, to be confirmed with EMO users during the pilot.
+The first map shows the EMO's current process (As-Is). The other three show each role's journey with EMO Tracker (To-Be). Their thoughts and feelings are the expected experience.
 
 ### User Journey Map of the Current Process (As-Is)
 
@@ -388,7 +388,8 @@ The As-Is map describes how EMO members keep the schedule and prepare events bef
   - reports made by hand
 - **Feelings curve:** stays at or below neutral throughout, and reaches its lowest point at tracking readiness.
 - **Last row:** instead of opportunities, it names the EMO Tracker feature that addresses each pain point.
-- **Limits:** items marked with an asterisk, such as how requests arrive and how work is assigned today, are to be confirmed with the EMO. The feelings are inferred from the documented problems rather than observed.
+- **Touchpoints:** requests arrive by walk-in at the EMO office or by a message to an EMO member the department knows; assigning the work, judging readiness and making reports all happen in the shared sheet (interview and observation, Appendix C).
+- **Limits:** the feelings are inferred from the documented problems rather than observed.
 
 This map supports the need for the system: each of its pain points corresponds to a feature in the To-Be journeys that follow.
 
