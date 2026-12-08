@@ -4,14 +4,9 @@ use App\Services\Backup;
 use App\Services\ScheduleImport;
 use App\Services\ScheduleTidy;
 use Illuminate\Database\QueryException;
-use Illuminate\Foundation\Inspiring;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
-
-Artisan::command('inspire', function () {
-    $this->comment(Inspiring::quote());
-})->purpose('Display an inspiring quote');
 
 Artisan::command('backup:run {--name= : Save a named snapshot that is never deleted automatically}', function () {
     $path = Backup::create($this->option('name'));
@@ -47,6 +42,16 @@ Artisan::command('backup:restore {file? : Backup file name, snapshot name, or pa
     }
     if (! $this->option('force') && ! $this->confirm('Restore it?')) {
         return $this->info('Cancelled. Nothing was changed.');
+    }
+
+    // The current data is saved first, so a wrong restore can be undone.
+    try {
+        $this->info('Current data saved first: '.basename(Backup::create('before-restore-'.now()->format('Y-m-d_His_v'))));
+    } catch (Throwable $e) {
+        $this->warn("Couldn't save the current data first: {$e->getMessage()}");
+        if (! $this->option('force') && ! $this->confirm('Restore anyway? The current data cannot be brought back.')) {
+            return $this->info('Cancelled. Nothing was changed.');
+        }
     }
 
     Backup::restore($path);

@@ -4,8 +4,10 @@ export async function downloadFile(url, fallbackName = 'download') {
   const response = await api.get(url, { responseType: 'blob' })
 
   const disposition = response.headers['content-disposition'] || ''
-  const match = /filename="?([^"]+)"?/.exec(disposition)
-  const filename = match ? match[1] : fallbackName
+  // A name with letters like "ñ" comes as filename*=UTF-8''..., next to a plain-letters copy.
+  const encoded = /filename\*=UTF-8''([^;]+)/i.exec(disposition)
+  const plain = /filename="?([^";]+)"?/.exec(disposition)
+  const filename = encoded ? decodeURIComponent(encoded[1]) : plain ? plain[1] : fallbackName
 
   const blobUrl = window.URL.createObjectURL(response.data)
   const a = document.createElement('a')

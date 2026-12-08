@@ -239,7 +239,7 @@ All demo accounts use password: **`password123`**
 3. In `backend`, run `php artisan migrate:fresh --seed`. This loads 38 sample events, 18 tasks, the 10 demo accounts and a sample document.
 4. To switch back to the real data, change `DB_DATABASE` back to `emo_tracker` and restart the app.
 
-Deleted something by mistake? The app backs up each database once a day. `php artisan backup:list` shows the backups, and `php artisan backup:restore` brings back the newest one.
+Deleted something by mistake? The app backs up each database once a day. `php artisan backup:list` shows the backups, and `php artisan backup:restore` brings back the newest one. It saves the current data first as a `before-restore-...` snapshot, so a wrong restore can be undone with `php artisan backup:restore before-restore-...` (the name `backup:list` shows).
 
 ---
 
